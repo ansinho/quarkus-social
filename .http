@@ -1,0 +1,9 @@
+POST http://localhost:8081/users
+Content-Type: application/json
+
+{"name": "Anderson", "age": 29}
+
+###
+
+GET http://localhost:8081/users
+Content-Type: application/json
